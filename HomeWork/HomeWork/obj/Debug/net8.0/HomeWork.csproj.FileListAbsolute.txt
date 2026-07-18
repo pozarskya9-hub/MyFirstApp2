@@ -1,0 +1,14 @@
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\bin\Debug\net8.0\HomeWork.exe
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\bin\Debug\net8.0\HomeWork.deps.json
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\bin\Debug\net8.0\HomeWork.runtimeconfig.json
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\bin\Debug\net8.0\HomeWork.dll
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\bin\Debug\net8.0\HomeWork.pdb
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\HomeWork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\HomeWork.AssemblyInfoInputs.cache
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\HomeWork.AssemblyInfo.cs
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\HomeWork.csproj.CoreCompileInputs.cache
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\HomeWork.dll
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\refint\HomeWork.dll
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\HomeWork.pdb
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\HomeWork.genruntimeconfig.cache
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\ref\HomeWork.dll
