@@ -5,6 +5,30 @@
     {
       "AbsoluteMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|c:\\users\\ruchk\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\homework\\rpghomework\\rpghomework\\rpghomework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|solutionrelative:rpghomework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|c:\\users\\ruchk\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\homework\\rpghomework\\rpghomework\\rpghomework\\dungeon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|solutionrelative:rpghomework\\dungeon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|c:\\users\\ruchk\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\homework\\rpghomework\\rpghomework\\rpghomework\\rpghomework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|solutionrelative:rpghomework\\rpghomework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|c:\\users\\ruchk\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\homework\\rpghomework\\rpghomework\\rpghomework\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|solutionrelative:rpghomework\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|c:\\users\\ruchk\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\homework\\rpghomework\\rpghomework\\rpghomework\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|solutionrelative:rpghomework\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|c:\\users\\ruchk\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\homework\\rpghomework\\rpghomework\\rpghomework\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|solutionrelative:rpghomework\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|c:\\users\\ruchk\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\homework\\rpghomework\\rpghomework\\rpghomework\\interval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{171F722C-D72E-4AC4-9A89-109B593A8391}|RPGHomework\\RPGHomework.csproj|solutionrelative:rpghomework\\interval.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +38,86 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Unit.cs",
+              "DocumentMoniker": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\Unit.cs",
+              "RelativeDocumentMoniker": "RPGHomework\\Unit.cs",
+              "ToolTip": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\Unit.cs",
+              "RelativeToolTip": "RPGHomework\\Unit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T12:35:31.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\Room.cs",
+              "RelativeDocumentMoniker": "RPGHomework\\Room.cs",
+              "ToolTip": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\Room.cs",
+              "RelativeToolTip": "RPGHomework\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T12:32:30.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dungeon.cs",
+              "DocumentMoniker": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\Dungeon.cs",
+              "RelativeDocumentMoniker": "RPGHomework\\Dungeon.cs",
+              "ToolTip": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\Dungeon.cs",
+              "RelativeToolTip": "RPGHomework\\Dungeon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T12:30:32.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RPGHomework",
+              "DocumentMoniker": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\RPGHomework.csproj",
+              "RelativeDocumentMoniker": "RPGHomework\\RPGHomework.csproj",
+              "ToolTip": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\RPGHomework.csproj",
+              "RelativeToolTip": "RPGHomework\\RPGHomework.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-08T12:14:38.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Weapon.cs",
+              "DocumentMoniker": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\Weapon.cs",
+              "RelativeDocumentMoniker": "RPGHomework\\Weapon.cs",
+              "ToolTip": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\Weapon.cs",
+              "RelativeToolTip": "RPGHomework\\Weapon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T12:14:47.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Interval.cs",
+              "DocumentMoniker": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\Interval.cs",
+              "RelativeDocumentMoniker": "RPGHomework\\Interval.cs",
+              "ToolTip": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\Interval.cs",
+              "RelativeToolTip": "RPGHomework\\Interval.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T12:14:06.847Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +126,7 @@
               "RelativeDocumentMoniker": "RPGHomework\\Program.cs",
               "ToolTip": "C:\\Users\\ruchk\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\HomeWork\\RPGHomework\\RPGHomework\\RPGHomework\\Program.cs",
               "RelativeToolTip": "RPGHomework\\Program.cs",
-              "ViewState": "AgIAACgAAAAAAAAAAAA/wDcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-08T10:16:09.938Z",
               "EditorCaption": ""
