@@ -12,3 +12,4 @@ C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\D
 C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\HomeWork.pdb
 C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\HomeWork.genruntimeconfig.cache
 C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\ref\HomeWork.dll
+C:\Users\ruchk\OneDrive\Рабочий стол\HomeWork\HomeWork\HomeWork\obj\Debug\net8.0\HomeWork.sourcelink.json

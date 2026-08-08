@@ -6,71 +6,59 @@ namespace HomeWork
     {
         static void Main(string[] args)
         {
-            // ---------------- ЗАДАНИЕ 1 ----------------
-            int[] fibonacci = { 0, 1, 1, 2, 3, 5, 8, 13 };
+            // ---------- ЗАДАНИЕ 1 ----------
+            int a = 0;
+            int b = 1;
 
-            // ---------------- ЗАДАНИЕ 2 ----------------
-            string[] months =
-            {
-                "January", "February", "March", "April",
-                "May", "June", "July", "August",
-                "September", "October", "November", "December"
-            };
+            Console.WriteLine("Fibonacci:");
+            Console.WriteLine(a);
+            Console.WriteLine(b);
 
-            // ---------------- ЗАДАНИЕ 3 ----------------
-            int[,] matrix =
+            for (int i = 2; i < 10; i++)
             {
-                { (int)Math.Pow(2,1), (int)Math.Pow(3,1), (int)Math.Pow(4,1) },
-                { (int)Math.Pow(2,2), (int)Math.Pow(3,2), (int)Math.Pow(4,2) },
-                { (int)Math.Pow(2,3), (int)Math.Pow(3,3), (int)Math.Pow(4,3) }
-            };
+                int c = a + b;
+                Console.WriteLine(c);
+                a = b;
+                b = c;
+            }
 
-            // ---------------- ЗАДАНИЕ 4 ----------------
-            double[][] jaggedArray =
+            Console.WriteLine();
+
+            // ---------- ЗАДАНИЕ 2 ----------
+            Console.WriteLine("Even numbers 2–20:");
+            for (int i = 2; i <= 20; i += 2)
             {
-                new double[] { 1, 2, 3, 4, 5 },
-                new double[] { Math.E, Math.PI },
-                new double[]
+                Console.WriteLine(i);
+            }
+
+            Console.WriteLine();
+
+            // ---------- ЗАДАНИЕ 3 ----------
+            Console.WriteLine("Multiplication table 1–5:");
+            for (int i = 1; i <= 5; i++)
+            {
+                for (int j = 1; j <= 5; j++)
                 {
-                    Math.Log10(1),
-                    Math.Log10(10),
-                    Math.Log10(100),
-                    Math.Log10(1000)
+                    Console.Write(i * j + " ");
                 }
-            };
-
-            // ---------------- ЗАДАНИЕ 5 ----------------
-            int[] array = { 1, 2, 3, 4, 5 };
-            int[] array2 = { 7, 8, 9, 10, 11, 12, 13 };
-
-            // копируем первые 3 элемента array → array2
-            Array.Copy(array, array2, 3);
-
-            // ---------------- ЗАДАНИЕ 6 ----------------
-            Array.Resize(ref array, array.Length * 2);
-
-            // ---------------- ВЫВОД ----------------
-            Console.WriteLine("Fibonacci: " + string.Join(", ", fibonacci));
-            Console.WriteLine("Months: " + string.Join(", ", months));
-
-            Console.WriteLine("Matrix:");
-            for (int i = 0; i < matrix.GetLength(0); i++)
-            {
-                Console.WriteLine(
-                    matrix[i, 0] + " " +
-                    matrix[i, 1] + " " +
-                    matrix[i, 2]
-                );
+                Console.WriteLine();
             }
 
-            Console.WriteLine("Jagged array:");
-            foreach (var arr in jaggedArray)
-            {
-                Console.WriteLine(string.Join(", ", arr));
-            }
+            Console.WriteLine();
 
-            Console.WriteLine("Array2 after copy: " + string.Join(", ", array2));
-            Console.WriteLine("Array after resize: " + string.Join(", ", array));
+            // ---------- ЗАДАНИЕ 4 ----------
+            string password = "qwerty";
+            string? input;
+
+            do
+            {
+                Console.Write("Enter password: ");
+                input = Console.ReadLine();
+            }
+            while (input != password);
+
+            Console.WriteLine("Access granted!");
+
         }
     }
 }

@@ -1,0 +1,29 @@
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.db
+*.mdb
+*.opendb
+*.pdb
+
+# VS Code
+.vscode/
+
+# Rider / JetBrains
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.dll
+*.exe
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
