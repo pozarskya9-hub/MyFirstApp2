@@ -87,10 +87,7 @@ UserSettings/
 ServerData/
  
 # Auto-generated IDE files
-*.csproj
-*.unityproj
 *.pidb
-*.booproj
 *.svd
 *.pdb
  
